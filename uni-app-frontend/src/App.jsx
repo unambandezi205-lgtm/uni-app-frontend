@@ -5,7 +5,7 @@ import {
   ChevronRight, LayoutDashboard, Users, FileText, Settings, Search, 
   Filter, Clock, XCircle, ExternalLink, Play, ArrowLeft, User, ShieldCheck, AlertTriangle
 } from 'lucide-react';
-import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js/+esm';
+import { createClient } from '@supabase/supabase-js';
 
 // ==========================================
 // 1. ADMIN DASHBOARD COMPONENT & DATA
